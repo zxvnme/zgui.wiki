@@ -1,4 +1,4 @@
-### Welcome to the zgui wiki!
+### First steps
 To start using zgui:
 1. Clone the repository if you haven't done it yet. (`git clone https://github.com/zxvnme/zgui`)
 2. Open cloned directory. (`cd zgui`)
